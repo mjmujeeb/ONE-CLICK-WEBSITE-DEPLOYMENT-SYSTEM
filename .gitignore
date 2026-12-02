@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+data/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+.dotnet/

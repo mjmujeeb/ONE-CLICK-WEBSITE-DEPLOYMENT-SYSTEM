@@ -1,0 +1,4 @@
+body { background: #f4f6f9; }
+.log-pane { background: #111827; color: #d1fae5; padding: 1rem; border-radius: .5rem; min-height: 14rem; white-space: pre-wrap; font-size: .8rem; }
+.badge-status { min-width: 5.5rem; }
+.nav-tabs .nav-link { cursor: pointer; }
